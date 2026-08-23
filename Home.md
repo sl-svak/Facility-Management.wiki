@@ -11,6 +11,7 @@ Aplikace je navržena tak, aby její zprovoznění na běžném webhostingu bylo
 
 1. **Nahrání souborů:**
    Stáhněte si tento repozitář (jako ZIP nebo pomocí `git clone`) a nahrajte všechny soubory přes FTP na svůj webový server do požadované složky (např. `public_html/cmms`).
+   *   před instalaci je potřeba nepřesouvat soubor `.htaccess` v kořenovém adresáři, tento soubor se přidá až po dokončení instalace webu
 
 2. **Nastavení práv pro zápis (CHMOD):**
    Aby systém mohl správně ukládat konfigurační soubor a vyfocené snímky závad, ujistěte se, že následující složky mají práva pro zápis (typicky CHMOD 755 nebo 775):
