@@ -7,6 +7,25 @@ Aplikace je navržena tak, aby její zprovoznění na běžném webhostingu bylo
 *   PHP verze 7.4 nebo novější
 *   MySQL nebo MariaDB databáze
 
+## 📁 Struktura projektu
+
+Aplikace využívá zjednodušenou MVC (Model-View-Controller) architekturu pro snadnou orientaci a údržbu kódu.
+
+```text
+.
+├── app/
+│   ├── Controllers/   # Řídící logika (zpracování dat a uživatelských akcí)
+│   ├── Core/          # Jádro systému (databáze, autentizace uživatelů)
+│   ├── Models/        # Komunikace s databází (SQL dotazy)
+│   ├── Views/         # Šablony vzhledu (HTML/PHP rozhraní)
+│   └── tcpdf/         # Knihovna třetí strany pro generování PDF protokolů
+├── assets/
+│   ├── css/           # Kaskádové styly (style.css)
+│   └── uploads/       # Zabezpečená složka pro ukládání fotodokumentace a podpisů
+├── config/            # Konfigurační soubory (údaje k databázi)
+├── index.php          # Hlavní router (vyhazovač), přes který prochází všechny požadavky
+└── install.php        # Automatický instalační průvodce (po nasazení smazat)
+
 ### Postup instalace (Krok za krokem)
 
 1. **Nahrání souborů:**
