@@ -9,6 +9,12 @@ Aplikace je navržena tak, aby její zprovoznění na běžném webhostingu bylo
 
 ### 📁 Struktura projektu
 
+```text
+kód
+kód
+kód
+```
+
 Aplikace využívá zjednodušenou MVC (Model-View-Controller) architekturu pro snadnou orientaci a údržbu kódu.
 
 ```text
