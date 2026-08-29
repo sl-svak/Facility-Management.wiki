@@ -25,7 +25,7 @@ Aplikace využívá zjednodušenou MVC (Model-View-Controller) architekturu pro 
 ├── config/            # Konfigurační soubory (údaje k databázi)
 ├── index.php          # Hlavní router (vyhazovač), přes který prochází všechny požadavky
 └── install.php        # Automatický instalační průvodce (po nasazení smazat)
-`
+````markdown
 
 
 ### Postup instalace (Krok za krokem)
