@@ -7,7 +7,7 @@ Aplikace je navržena tak, aby její zprovoznění na běžném webhostingu bylo
 *   PHP verze 7.4 nebo novější
 *   MySQL nebo MariaDB databáze
 
-## 📁 Struktura projektu
+### 📁 Struktura projektu
 
 Aplikace využívá zjednodušenou MVC (Model-View-Controller) architekturu pro snadnou orientaci a údržbu kódu.
 
@@ -25,6 +25,7 @@ Aplikace využívá zjednodušenou MVC (Model-View-Controller) architekturu pro 
 ├── config/            # Konfigurační soubory (údaje k databázi)
 ├── index.php          # Hlavní router (vyhazovač), přes který prochází všechny požadavky
 └── install.php        # Automatický instalační průvodce (po nasazení smazat)
+
 
 ### Postup instalace (Krok za krokem)
 
