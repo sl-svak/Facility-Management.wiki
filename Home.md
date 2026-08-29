@@ -12,7 +12,7 @@ Aplikace je navržena tak, aby její zprovoznění na běžném webhostingu bylo
 Aplikace využívá zjednodušenou MVC (Model-View-Controller) architekturu pro snadnou orientaci a údržbu kódu.
 
 `
-```
+```text
 ├── app/
 │   ├── Controllers/   # Řídící logika (zpracování dat a uživatelských akcí)
 │   ├── Core/          # Jádro systému (databáze, autentizace uživatelů)
