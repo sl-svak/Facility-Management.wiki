@@ -36,7 +36,7 @@ Aplikace využívá zjednodušenou MVC (Model-View-Controller) architekturu pro 
 
 Stáhněte si tento repozitář a nahrajte všechny soubory přes FTP na svůj webový server.
 
-> **⚠️ DŮLEŽITÉ:** Soubor `.htaccess` nahrajte do kořenového adresáře **až po úspěšném dokončení instalace**. U některých hostingů (např. unas.cz) může jeho předčasná přítomnost způsobit chybu 500.
+> **⚠️ DŮLEŽITÉ:** Soubor `.htaccess` nahrajte do kořenového adresáře **až po úspěšném dokončení instalace**. U některých hostingů (např. wz.cz) může jeho předčasná přítomnost způsobit chybu 500.
 
 ### 2. Nastavení práv pro zápis (CHMOD)
 
