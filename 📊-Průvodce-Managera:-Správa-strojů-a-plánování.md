@@ -43,6 +43,8 @@ V tabulce u každého zařízení najdete akční tlačítka:
 * 📝 **Vyplnit:** Otevře formulář revize pro ruční vyplnění z počítače (např. pokud se QR kód na stroji poškodí).
 
 ![Screenshot: Tabulka zařízení a tlačítko tisku QR](URL_VÁŠ_SCREENSHOT_SEZNAM_STROJU.jpg)
+<img width="1100" height="206" alt="image" src="https://github.com/user-attachments/assets/80e7cf9a-ee58-4e40-b478-f90a392ac724" />
+
 
 ---
 
