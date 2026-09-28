@@ -1,1 +1,1 @@
-📊 [Průvodce Managera](https://www.google.com/search?q=Role-Manager&utm_source=gemini&authuser=4)
+📊 **Průvodce Managera**  - na této sekci se pracuje
