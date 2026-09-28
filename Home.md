@@ -1,3 +1,17 @@
+
+# Vítejte v nápovědě CMMS Cosmonde
+
+## Role-based Rozcestník (Tři výrazné odkazy):
+
+       ### 🛠️ [Průvodce Technika](https://www.google.com/search?q=Role-Technik&utm_source=gemini&authuser=4): Práce v terénu, skenování, vyplňování, opravy.
+
+      ###  📊 [Průvodce Managera](https://www.google.com/search?q=Role-Manager&utm_source=gemini&authuser=4): Správa strojů, tvorba formulářů, plánování, reporty.
+
+      ###  ⚙️ [Průvodce Administrátora](https://www.google.com/search?q=Role-Admin&utm_source=gemini&authuser=4): Uživatelské účty, nastavení bezpečnosti a systému.
+
+    Často hledané: Odkaz na [FAQ a řešení problémů](https://www.google.com/search?q=FAQ&utm_source=gemini&authuser=4).
+
+
 # ⚙️ Instalace a nasazení (Deployment)
 
 Aplikace je navržena tak, aby její zprovoznění na běžném webhostingu bylo co nejjednodušší. Nevyžaduje složité instalace přes příkazovou řádku (žádný Composer ani Node.js).
