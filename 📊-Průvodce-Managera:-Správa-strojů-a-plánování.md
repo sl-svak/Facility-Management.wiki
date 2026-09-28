@@ -1,5 +1,3 @@
-# 📊 Průvodce Managera: Správa strojů a plánování
-
 Tato část dokumentace je určena uživatelům s rolí **Manager**. Jako manager máte na starosti evidenci strojů, tvorbu kontrolních postupů (šablon), plánování pravidelné údržby a generování reportů z provedených prací.
 
 * Přihlašovací jméno pro Managera: `dispečer`
