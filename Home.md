@@ -3,7 +3,12 @@
 
 ## ⚙️ [Instalace a nasazení (Deployment)](https://github.com/sl-svak/Facility-Management/wiki/Instalace-a-nasazen%C3%AD-(Deployment)): Průvodce instalcí a aktualizací CMMS webového systému
 
+
+***
+
 ## Role-based Rozcestník (Tři výrazné odkazy):
+
+Pro odzkoušení funkcí a možností webu je potřeba začít s účtem **📊 Managera**. Přihlašovací údaje jsou nuvedené na začátku průvodce daného typu uživatele.
 
 ### 🛠️ [Průvodce Technika](https://github.com/sl-svak/Facility-Management/wiki/%F0%9F%9B%A0%EF%B8%8F-Pr%C5%AFvodce-Technika): Práce v terénu, skenování, vyplňování, opravy.
 
