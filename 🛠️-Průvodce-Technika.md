@@ -1,0 +1,1 @@
+🛠️ [Průvodce Technika](https://www.google.com/search?q=Role-Technik&utm_source=gemini&authuser=4)
