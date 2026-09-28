@@ -5,11 +5,11 @@
 
 ## Role-based Rozcestník (Tři výrazné odkazy):
 
-### 🛠️ [Průvodce Technika](https://www.google.com/search?q=Role-Technik&utm_source=gemini&authuser=4): Práce v terénu, skenování, vyplňování, opravy.
+### 🛠️ [Průvodce Technika](https://github.com/sl-svak/Facility-Management/wiki/%F0%9F%9B%A0%EF%B8%8F-Pr%C5%AFvodce-Technika): Práce v terénu, skenování, vyplňování, opravy.
 
-###  📊 [Průvodce Managera](https://www.google.com/search?q=Role-Manager&utm_source=gemini&authuser=4): Správa strojů, tvorba formulářů, plánování, reporty.
+###  📊 [Průvodce Managera](https://github.com/sl-svak/Facility-Management/wiki/%F0%9F%93%8A-Pr%C5%AFvodce-Managera): Správa strojů, tvorba formulářů, plánování, reporty.
 
-###  ⚙️ [Průvodce Administrátora](https://www.google.com/search?q=Role-Admin&utm_source=gemini&authuser=4): Uživatelské účty, nastavení bezpečnosti a systému.
+###  ⚙️ [Průvodce Administrátora](https://github.com/sl-svak/Facility-Management/wiki/%E2%9A%99%EF%B8%8F-Pr%C5%AFvodce-Administr%C3%A1tora): Uživatelské účty, nastavení bezpečnosti a systému.
 
 Často hledané: Odkaz na [FAQ a řešení problémů](https://www.google.com/search?q=FAQ&utm_source=gemini&authuser=4).
 
