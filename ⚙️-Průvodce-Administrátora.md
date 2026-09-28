@@ -1,1 +1,1 @@
-⚙️ [Průvodce Administrátora](https://www.google.com/search?q=Role-Admin&utm_source=gemini&authuser=4):
+⚙️ [Průvodce Administrátora] - na této sekci se pracuje
