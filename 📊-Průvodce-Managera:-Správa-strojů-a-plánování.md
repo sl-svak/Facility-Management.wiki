@@ -64,6 +64,8 @@ V tabulce u každého zařízení najdete akční tlačítka:
 4. Klikněte na **Uložit šablonu formuláře**.
 
 ![Screenshot: Editor formulářů a přidávání polí](URL_VÁŠ_SCREENSHOT_EDITOR_SABLON.jpg)
+<img width="1598" height="650" alt="image" src="https://github.com/user-attachments/assets/ac932923-8297-4970-a9c0-a4541d55eb7f" />
+
 
 > **Důležité – Automatické závady u číselných limitů:**
 > Při přidávání položky **Číselné měření** se vás systém zeptá na *Minimální* a *Maximální* hodnotu. Pokud technik při kontrole zadá hodnotu, která je **mimo tyto limity**, systém automaticky vyhlásí stav "KO" a **založí chybový tiket** pro oddělení údržby.
