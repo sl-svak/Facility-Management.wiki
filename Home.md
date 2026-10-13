@@ -1,5 +1,5 @@
 
-# Vítejte v nápovědě CMMS Cosmonde
+# Vítejte v nápovědě CMMS pro údržbu
 
 ## ⚙️ [Instalace a nasazení (Deployment)](https://github.com/sl-svak/Facility-Management/wiki/Instalace-a-nasazen%C3%AD-(Deployment)): Průvodce instalcí a aktualizací CMMS webového systému
 
